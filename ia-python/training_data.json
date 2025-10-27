@@ -1,0 +1,1626 @@
+[
+  {
+    "texto": "A farmácia da UBS está sem remédio para pressão alta",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Faltam medicamentos para diabetes na unidade",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Não tem analgésico disponível na farmácia",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A receita médica não foi atendida por falta de estoque",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Medicamento para hipertensão em falta há semanas",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Demora muito para conseguir consulta médica",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Fila de espera muito longa no atendimento",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Médico não atendeu no horário marcado",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Agendamento de consulta muito difícil",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Atendimento médico muito demorado",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Ar condicionado quebrado na UBS",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Banheiro da unidade está sujo",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Luz do corredor não funciona",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Elevador da unidade está com defeito",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Sala de espera precisa de reforma",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Denuncio desvio de medicamentos na farmácia",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Irregularidade na distribuição de remédios",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Abuso de poder do farmacêutico",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Fraude na dispensação de medicamentos",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Negligência no controle de estoque",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Denuncio má conduta do médico",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Irregularidade no atendimento médico",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Abuso de autoridade do enfermeiro",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Negligência médica grave",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Corrupção no agendamento de consultas",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Denuncio desvio de verba para reforma",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Irregularidade na manutenção predial",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Abuso na contratação de serviços",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Fraude na compra de equipamentos",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Negligência na limpeza da unidade",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Solicito medicamento para pressão alta",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Preciso de receita para diabetes",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Gostaria de informações sobre medicamentos",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Solicito orientação sobre uso de remédios",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Peço esclarecimento sobre prescrição médica",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Solicito agendamento de consulta médica",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Preciso de exame laboratorial",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Gostaria de marcar consulta com especialista",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Solicito segunda opinião médica",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Peço informações sobre horários de atendimento",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Solicito reforma do banheiro",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Preciso de melhor iluminação na sala",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Gostaria de ar condicionado na UBS",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Solicito manutenção do elevador",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Peço melhorias na acessibilidade",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Parabéns pelo excelente atendimento da farmácia",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Agradeço a farmacêutica pela atenção",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Excelente serviço na dispensação de medicamentos",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Farmacêutico muito competente e atencioso",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Muito obrigado pelo atendimento na farmácia",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Parabéns pelo atendimento médico excelente",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Agradeço ao médico pela competência",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Excelente profissionalismo da equipe médica",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Enfermeiro muito atencioso e cuidadoso",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Muito obrigado pelo atendimento de qualidade",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Parabéns pela limpeza da unidade",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Agradeço pela manutenção do prédio",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Excelente estrutura física da UBS",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Ambiente muito agradável e organizado",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Muito obrigado pelas melhorias na unidade",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Não havia seringa para aplicar a insulina",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O atendimento na farmácia é muito lento, tive que esperar mais de uma hora.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Preciso do remédio para tireoide e a farmácia está desabastecida.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O farmacêutico foi grosseiro ao explicar como usar o medicamento.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A UBS só disponibiliza genéricos de má qualidade.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Meu remédio não foi entregue completo, veio apenas metade do que estava na receita.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Falta material para curativo, não tem gaze nem esparadrapo.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A validade do medicamento entregue é muito curta, vai vencer no próximo mês.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Não consegui pegar o antibiótico, o estoque zerou.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Horário de funcionamento da farmácia é muito restrito.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Houve erro na dispensação e me deram o remédio errado.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Não há informações claras sobre quais medicamentos estão disponíveis.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O sistema de controle de estoque de medicamentos está sempre fora do ar.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A farmácia não aceita receitas de médicos particulares.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Fui mal atendido na janela de retirada de remédios.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O médico mal olhou na minha cara durante a consulta.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A enfermeira que fez a triagem foi muito impaciente.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Tentamos ligar o dia todo e o telefone da UBS só dá ocupado.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Fui ignorado pelos funcionários da recepção.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Não há prioridade para idosos no agendamento.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A marcação de exames demora meses para sair.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Não consegui falar com o assistente social da unidade.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Fui tratado com desdém pelo profissional de saúde.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Atraso no início do plantão médico, esperando desde cedo.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Tive que repetir toda a minha história para três profissionais diferentes.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Há ratos na área externa da unidade de saúde.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "O teto da sala de espera está com infiltração e mofo.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "A rampa de acesso para cadeirantes não segue as normas.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "A sala de vacinação está muito quente, sem ventilação adequada.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Falta papel higiênico e sabonete nos banheiros.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "O equipamento de Raio-X está quebrado há meses.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "O lixo hospitalar está exposto no corredor.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "O pátio da UBS está cheio de mato e entulho.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "As portas dos consultórios não fecham direito.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "A falta de água na unidade prejudicou o atendimento.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Denuncio descarte inadequado de medicamentos vencidos.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Houve furto de insumos da farmácia da unidade.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O farmacêutico não está registrando as saídas dos controlados.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Suspeita de falsificação de notas fiscais de compra de remédios.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Denuncio a venda ilegal de medicamentos dentro da unidade.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Há funcionários consumindo medicamentos da farmácia.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A equipe da farmácia está desviando fraldas geriátricas.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Irregularidade no armazenamento de vacinas, a geladeira está em temperatura errada.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Denuncio manipulação de dados de estoque de medicamentos.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O auxiliar de farmácia não tem habilitação para a função.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O dentista está cobrando por procedimentos que deveriam ser gratuitos.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Denuncio que o médico está faltando com frequência sem justificativa.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Houve violação do sigilo médico, o enfermeiro divulgou informações.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O coordenador da unidade está privilegiando amigos no agendamento.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Fui vítima de racismo por parte de uma atendente.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O médico se negou a atender um paciente em estado grave.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Ato de corrupção: cobrando para furar fila de exame.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Funcionário da triagem estava embriagado durante o serviço.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Denuncio agressão verbal por parte de um técnico de enfermagem.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Há um esquema de desvio de senhas de atendimento preferencial.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Denuncio superfaturamento na compra de materiais de construção para a reforma.",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Irregularidade na contratação da empresa de segurança.",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Desvio de bens públicos como computadores e mobiliário da unidade.",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Obra da UBS paralisada há meses por desvio de recursos.",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Há uma ligação clandestina de água na unidade.",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Gostaria de saber como conseguir o medicamento de alto custo.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Solicito a segunda via da receita de controle especial.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Preciso de um kit para aferição de glicemia.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Peço a inclusão do meu nome na lista de espera por um medicamento.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Solicito uma palestra sobre o uso racional de medicamentos.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Gostaria de saber qual o procedimento para retirada de insulina.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Solicito informações sobre a quantidade de remédio disponível.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Preciso de luvas de procedimento para uso domiciliar.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Peço a renovação da minha receita.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Gostaria de esclarecer a posologia do meu remédio.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Gostaria de uma consulta com o nutricionista da UBS.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Solicito o meu prontuário médico para levar a outro hospital.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Preciso de um encaminhamento para o cardiologista.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Gostaria de remarcar minha consulta de rotina.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Peço para fazer o teste rápido de HIV/Sífilis.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Solicito uma visita domiciliar da equipe de saúde.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Preciso atualizar meu cartão do SUS.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Gostaria de agendar a vacinação contra a gripe para meu filho.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Solicito um atestado de comparecimento à consulta.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Peço informações sobre os grupos de apoio da unidade.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Solicito a instalação de câmeras de segurança na parte externa.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Preciso de mais lixeiras na sala de espera.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Gostaria que consertassem as tomadas do consultório odontológico.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Solicito a poda das árvores no estacionamento.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Peço a dedetização da unidade por causa de insetos.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "A farmacêutica explicou tudo com muita clareza e paciência.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Estoque de medicamentos estava completo, não faltou nada.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O atendimento na farmácia foi rápido e muito eficiente.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O farmacêutico me orientou perfeitamente sobre o uso do inalador.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Agradeço a organização e limpeza da farmácia.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Elogio o programa de assistência farmacêutica da UBS.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Recebi o medicamento com a dose exata, excelente controle.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A recepcionista foi muito cordial e me ajudou com a documentação.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Parabéns ao dentista, ótimo profissional e muito gentil.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O tempo de espera para a consulta foi mínimo.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A equipe de enfermagem da sala de vacinas é maravilhosa.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O acolhimento da triagem foi humano e atencioso.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Elogio a rapidez e eficiência no agendamento de exames.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A profissional de saúde mental foi extremamente empática.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Toda a equipe da UBS é dedicada e atenciosa com os pacientes.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Agradeço pela nova sinalização da unidade, muito útil.",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "A sala de espera está confortável e organizada.",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Parabéns pela excelente pintura e conservação do prédio.",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "O acesso para pessoas com deficiência é de primeira qualidade.",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Elogio a limpeza constante e o ambiente higienizado.",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "O sistema de cadastro de retirada de remédios está sempre travando.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Não tem soro fisiológico para inalação na farmácia.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O controle de validade dos insumos da farmácia é falho.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Fui informado que o medicamento de asma só chega na próxima semana.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A quantidade de comprimidos que me deram está errada.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A sala de espera da farmácia é muito pequena para a quantidade de pessoas.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A UBS só tem agulhas grossas, não serve para injeção subcutânea.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O farmacêutico não soube tirar minhas dúvidas sobre interação medicamentosa.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Faltou o medicamento para controle de HIV na unidade.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O balcão de atendimento da farmácia é muito alto, difícil para cadeirantes.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A farmácia não funciona no horário de almoço.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Não há aviso sobre a falta de medicamentos essenciais.",
+    "categoria": "Reclamação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Os recepcionistas estão conversando e ignorando a fila de espera.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A consulta com o ginecologista foi cancelada de última hora sem aviso.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A falta de privacidade na triagem é inaceitável.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Não querem me dar o resultado do meu exame de sangue.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O telefone da ouvidoria nunca é atendido.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A equipe de enfermagem atrasou a aplicação da minha injeção.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Fui informado de que só tem vaga para o clínico geral daqui a 3 meses.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O médico me deu um diagnóstico apressado sem pedir exames.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Os agentes comunitários de saúde não estão fazendo as visitas na minha área.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Não consigo vaga para a fisioterapia.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A recepcionista me tratou com indiferença.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O atendimento para marcação de retorno é confuso.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O sistema de senhas está quebrado, causando tumulto.",
+    "categoria": "Reclamação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O cheiro de esgoto no banheiro da ala pediátrica está insuportável.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "A cadeira de rodas disponível na unidade está com o pneu furado.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "A sala de curativos não tem pia para higienização correta das mãos.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "As placas de identificação dos setores estão apagadas.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "O estacionamento da UBS é inseguro, falta vigilância.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "O aparelho de ultrassom está com defeito e não tem previsão de conserto.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "A rampa de acesso está escorregadia por causa da chuva.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Há vazamento de água na cozinha da unidade.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "As janelas do consultório não fecham, está entrando muito vento frio.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "O extintor de incêndio do corredor está vencido.",
+    "categoria": "Reclamação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Denuncio que estão adulterando a data de validade de alguns remédios.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Há falta de controle da temperatura da geladeira de armazenamento de vacinas.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Funcionários estão retirando remédios do estoque sem registro.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Denuncio a quebra de sigilo sobre as doenças dos pacientes ao entregar os remédios.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Há um esquema de favoritismo na distribuição de itens de higiene pessoal.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Irregularidade no armazenamento de insumos odontológicos.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Estão descartando medicamentos no lixo comum, é perigoso.",
+    "categoria": "Denúncia",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O funcionário da recepção está pedindo propina para adiantar consultas.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Denuncio a ausência constante do médico pediatra no horário de trabalho.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Houve imperícia no procedimento de retirada de ponto, causou infecção.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O enfermeiro está realizando procedimentos que não são de sua competência.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Denuncio a negligência do médico que não encaminhou o paciente grave ao hospital.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Há bullying contra pacientes por parte da equipe de acolhimento.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O dentista se recusa a atender pacientes com deficiência.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Denuncio a cobrança de taxa para emissão de laudos médicos.",
+    "categoria": "Denúncia",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Houve fraude na licitação para a compra de novas ambulâncias.",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Denuncio que o carro oficial da UBS está sendo usado para fins particulares.",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Uso de material de construção de péssima qualidade na obra da nova sala.",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Desvio de materiais de escritório e insumos de informática.",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Denuncio que a empresa de limpeza contratada não cumpre o contrato.",
+    "categoria": "Denúncia",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Solicito a relação completa dos medicamentos disponíveis na farmácia popular.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Preciso saber onde pegar o remédio para meu filho que faz tratamento.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Gostaria de uma orientação sobre como armazenar o medicamento refrigerado.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Solicito a substituição de um medicamento que causou reação adversa.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Peço para verificar se meu cadastro para retirada de fraldas está ativo.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Gostaria de falar com o farmacêutico responsável para tirar dúvidas técnicas.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Solicito a nota fiscal da retirada do meu remédio.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Preciso de um termômetro emprestado para medir a febre do meu bebê.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Gostaria de saber qual o horário de vacinação infantil.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Solicito o contato da ouvidoria municipal de saúde.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Preciso agendar uma consulta com o psicólogo.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Gostaria de me inscrever no grupo de caminhada e saúde.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Peço informações sobre como obter o cartão SUS para meu vizinho.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Solicito a presença de um intérprete de libras na próxima consulta.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Preciso de um documento que comprove minha vacinação completa.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Gostaria de saber o resultado do meu último exame laboratorial.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Solicito o cancelamento do meu agendamento médico de amanhã.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Peço informações sobre o dia do dentista na unidade.",
+    "categoria": "Solicitação",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Solicito um bicicletário na área externa da UBS.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Preciso de conserto na torneira do lavatório do consultório 3.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Gostaria de uma área de lazer para as crianças na sala de espera.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Solicito a limpeza das calhas do telhado para evitar inundações.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Peço a instalação de espelhos nos banheiros.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Solicito um bebedouro com água gelada, o atual está quente.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Gostaria de ver rampas de acesso com corrimão duplo.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Parabéns pela organização impecável do estoque da farmácia.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A equipe da farmácia é muito prestativa e tira todas as dúvidas.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Fui atendido rapidamente e com muita educação ao pegar o remédio.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Elogio a clareza na explicação sobre a dosagem do medicamento.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Muito obrigado por terem o medicamento que eu precisava em estoque.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "A farmacêutica me ajudou a entender a receita do meu avô.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Excelente controle de estoque, nunca falta meus medicamentos.",
+    "categoria": "Elogio",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "O médico me ouviu com atenção e demonstrou muita humanidade.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A equipe de enfermagem é nota 10, muito carinhosa com as crianças.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O agendamento da minha consulta foi muito rápido pelo telefone.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Parabéns ao dentista pelo excelente trabalho, sem dor.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A assistente social da unidade é muito competente.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Elogio a organização do fluxo de pacientes na triagem.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Agradeço a equipe por conseguir um encaixe de última hora para mim.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "O atendimento de todos na UBS é sempre muito cortês.",
+    "categoria": "Elogio",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "A unidade está sempre muito bem cuidada e limpa.",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "O ar condicionado da sala de espera funciona perfeitamente.",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Excelente iluminação e ventilação nos consultórios.",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Agradeço pelas melhorias na área externa da UBS.",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "A conservação dos banheiros públicos é exemplar.",
+    "categoria": "Elogio",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Seria interessante disponibilizar horários extras para retirada de medicamentos.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Sugiro incluir mais medicamentos de referência na farmácia da UBS.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Gostaria de receber alertas quando meu medicamento estiver próximo do fim do estoque.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Seria útil ter uma ficha de controle do uso de cada medicamento entregue.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Sugiro disponibilizar kits de primeiros socorros para casos emergenciais.",
+    "categoria": "Solicitação",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Seria bom instalar placas informativas indicando os setores da UBS.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Sugiro criar uma área de espera externa com sombra e bancos.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Gostaria de pedir a instalação de bebedouros próximos à sala de espera.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Sugiro a implementação de sinalização tátil para pessoas com deficiência visual.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Seria interessante instalar luminárias com sensor de movimento nos corredores.",
+    "categoria": "Solicitação",
+    "area": "Infraestrutura"
+  },  {
+    "texto": "Seria bom ter um sistema de agendamento online de consultas.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Sugiro que a farmácia informe o estoque de remédios em tempo real.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Poderiam disponibilizar horários de atendimento estendidos à noite.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Seria útil ter uma área de espera com mais assentos e conforto.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Sugiro instalar painéis digitais com informações de medicamentos.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Poderiam oferecer orientações sobre prevenção de doenças comuns na UBS.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Seria interessante ter caixas de sugestão físicas na unidade.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Sugiro treinamento de atendimento humanizado para os funcionários.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Poderiam organizar campanhas de conscientização sobre o uso correto de medicamentos.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Seria bom instalar rampas de acesso adicionais para cadeirantes.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Sugiro disponibilizar aplicativo para ver resultados de exames.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Seria útil ter horários de vacinação flexíveis aos finais de semana.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Poderiam criar folders informativos sobre medicamentos e efeitos colaterais.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Sugiro melhorar a sinalização interna para encontrar setores rapidamente.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Seria interessante disponibilizar kits básicos de primeiros socorros para pacientes.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Sugiro implementar pesquisa de satisfação rápida após atendimentos.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Poderiam instalar climatização nas salas de espera para maior conforto.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Seria útil criar uma central de informações sobre campanhas de saúde.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Sugiro disponibilizar consultas online para esclarecimento de dúvidas simples.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Poderiam fornecer horários de entrega de medicamentos com aviso por SMS.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Sugiro instalar bebedouros em locais estratégicos da UBS.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Seria bom oferecer workshops sobre alimentação saudável e prevenção de doenças.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Poderiam criar um canal de comunicação direta para dúvidas de pacientes crônicos.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Sugiro aumentar a quantidade de computadores para agendamento de consultas online.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Seria interessante disponibilizar vídeos educativos sobre medicamentos.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Poderiam oferecer transporte gratuito para pacientes com dificuldade de locomoção.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Sugiro instalar lixeiras separadas para recicláveis e orgânicos.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Seria útil criar uma central de ajuda virtual para agendamento e dúvidas.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Poderiam melhorar a iluminação dos corredores internos da unidade.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Sugiro que a farmácia faça campanha de conscientização sobre automedicação.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Seria bom ter área de recreação para crianças na sala de espera.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Poderiam disponibilizar folhetos explicativos sobre exames comuns.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Sugiro oferecer canais de comunicação via WhatsApp para dúvidas rápidas.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Seria interessante criar espaço para fisioterapia preventiva na unidade.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Poderiam fornecer informação sobre alternativas de medicamentos quando há falta de estoque.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Sugiro disponibilizar autoatendimento digital para renovação de receitas.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Seria útil instalar sistemas de senha digital para agilizar a fila.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Poderiam criar horários exclusivos para idosos e gestantes na UBS.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Sugiro instalar telas de informação com dicas de saúde nas salas de espera.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Seria bom ter atendimento farmacêutico por videoconferência.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Poderiam oferecer kits de cuidados preventivos para gestantes e idosos.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Sugiro disponibilizar balcões de atendimento mais baixos para cadeirantes.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Seria interessante criar uma lista de espera online para consultas e vacinas.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Poderiam oferecer vídeos explicativos sobre como aplicar medicamentos em casa.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Sugiro ter uma área para doação de sangue dentro da UBS.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Seria bom que a farmácia fornecesse instruções em braille para deficientes visuais.",
+    "categoria": "Sugestão",
+    "area": "Farmácia"
+  },
+  {
+    "texto": "Poderiam oferecer reuniões periódicas com pacientes para feedback sobre o serviço.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Sugiro criar uma área para atendimento de emergências rápidas fora do horário de pico.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  },
+  {
+    "texto": "Seria interessante que a UBS tivesse um aplicativo com mapa interno da unidade.",
+    "categoria": "Sugestão",
+    "area": "Infraestrutura"
+  },
+  {
+    "texto": "Poderiam implementar comunicação por SMS sobre mudanças de horário ou faltas de profissionais.",
+    "categoria": "Sugestão",
+    "area": "Atendimento"
+  }
+]

@@ -1,0 +1,42 @@
+<div class="app-container">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="header-content">
+        <img src="assets/logo.png" alt="OuvidorSUS Logo" class="logo">
+        <h1>{{ title }}</h1>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+        <mat-icon class="nav-icon">home</mat-icon>
+        <span class="nav-text">Home</span>
+      </a>
+      <a routerLink="/manifestacoes" routerLinkActive="active">
+        <mat-icon class="nav-icon">edit</mat-icon>
+        <span class="nav-text">Registrar</span>
+      </a>
+      <a routerLink="/dashboard" routerLinkActive="active">
+        <mat-icon class="nav-icon">dashboard</mat-icon>
+        <span class="nav-text">Dashboard</span>
+      </a>
+      <a routerLink="/insights" routerLinkActive="active">
+        <mat-icon class="nav-icon">psychology</mat-icon>
+        <span class="nav-text">Insights</span>
+      </a>
+      <a routerLink="/sobre" routerLinkActive="active">
+        <mat-icon class="nav-icon">info</mat-icon>
+        <span class="nav-text">Sobre</span>
+      </a>
+    </nav>
+  </aside>
+  
+  <div class="main-content">
+    <main class="app-main">
+      <router-outlet></router-outlet>
+    </main>
+    
+    <footer class="app-footer">
+      <p>&copy; 2024 OuvidorSUS - Sistema de Ouvidoria do SUS</p>
+    </footer>
+  </div>
+</div>

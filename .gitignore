@@ -1,0 +1,115 @@
+## Backend Java
+backend-java/target/
+backend-java/.mvn/
+backend-java/*.class
+backend-java/*.jar
+backend-java/*.war
+backend-java/*.ear
+backend-java/*.log
+backend-java/.settings/
+backend-java/.classpath
+backend-java/.project
+backend-java/.idea/
+backend-java/*.iml
+
+## Frontend Angular
+frontend-angular/node_modules/
+frontend-angular/dist/
+frontend-angular/.angular/
+frontend-angular/angular.json.bak
+frontend-angular/*.log
+frontend-angular/.idea/
+frontend-angular/.vs/
+frontend-angular/.vscode/
+frontend-angular/*.iml
+frontend-angular/.env
+frontend-angular/.env.local
+frontend-angular/.env.production
+frontend-angular/package-lock.json.bak
+
+## IA Python
+ia-python/__pycache__/
+ia-python/*.py[cod]
+ia-python/*$py.class
+ia-python/*.so
+ia-python/.Python
+ia-python/env/
+ia-python/venv/
+ia-python/ENV/
+ia-python/env.bak/
+ia-python/venv.bak/
+ia-python/*.log
+ia-python/.pytest_cache/
+ia-python/.mypy_cache/
+ia-python/.dmypy.json
+ia-python/dmypy.json
+ia-python/models/*.pkl
+ia-python/models/*.joblib
+ia-python/models/*.h5
+ia-python/models/*.model
+
+## IDEs e Editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.classpath
+.settings/
+*.iml
+*.ipr
+*.iws
+
+## Logs
+*.log
+logs/
+*.log.*
+
+## Banco de Dados
+*.db
+*.sqlite
+*.sqlite3
+
+## Docker
+.docker/
+docker-compose.override.yml
+
+## Sistema Operacional
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Arquivos Temporários
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+## Variáveis de Ambiente
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+## Build e Distribuição
+dist/
+build/
+out/
+target/
+*.tar.gz
+*.zip
+
+## Documentação
+docs/_build/
+docs/.doctrees/
+
+## Testes
+.coverage
+htmlcov/
+.pytest_cache/
+.coverage.*
+test-results/

@@ -1,0 +1,61 @@
+<div class="manifestacoes-container">
+  <div class="form-header">
+    <h1>Registrar Manifestação</h1>
+    <p>Descreva sua manifestação relacionada aos serviços de saúde pública</p>
+  </div>
+
+  <!-- Mensagens de feedback -->
+  <div class="feedback-messages" *ngIf="successMessage || errorMessage">
+    <div class="alert alert-success" *ngIf="successMessage">
+      <span class="alert-icon">✅</span>
+      {{ successMessage }}
+    </div>
+    <div class="alert alert-error" *ngIf="errorMessage">
+      <span class="alert-icon">❌</span>
+      {{ errorMessage }}
+    </div>
+  </div>
+
+  <!-- Resultado da classificação -->
+  <div class="resultado-section" *ngIf="resultado">
+    <h3>Classificação Automática</h3>
+    <div class="resultado-card">
+      <div class="resultado-item">
+        <span class="resultado-label">Categoria:</span>
+        <span class="resultado-value categoria">{{ resultado.categoria }}</span>
+      </div>
+      <div class="resultado-item">
+        <span class="resultado-label">Área Responsável:</span>
+        <span class="resultado-value area">{{ resultado.areaResponsavel }}</span>
+      </div>
+    </div>
+  </div>
+
+  <form class="manifestacao-form" (ngSubmit)="onSubmit()" #manifestacaoForm="ngForm">
+    <div class="form-section">
+      <div class="form-group">
+        <label for="texto">Sua Manifestação *</label>
+        <textarea 
+          id="texto" 
+          name="texto" 
+          [(ngModel)]="manifestacao.texto" 
+          required 
+          class="form-control"
+          rows="8"
+          placeholder="Descreva sua manifestação..."
+          [disabled]="isLoading"></textarea>
+        <small class="form-help">
+          Seja específico sobre sua experiência com os serviços de saúde pública.
+        </small>
+      </div>
+    </div>
+
+    <div class="form-actions">
+      <button type="button" class="btn btn-secondary" routerLink="/" [disabled]="isLoading">Voltar</button>
+      <button type="submit" class="btn btn-primary" [disabled]="!manifestacaoForm.form.valid || isLoading">
+        <span *ngIf="isLoading" class="loading-spinner"></span>
+        {{ isLoading ? 'Enviando...' : 'Enviar Manifestação' }}
+      </button>
+    </div>
+  </form>
+</div>

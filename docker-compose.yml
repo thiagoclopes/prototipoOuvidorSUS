@@ -1,0 +1,57 @@
+version: "3.8"
+
+services:
+  backend-java:
+    build: ./backend-java
+    container_name: backend-java
+    ports:
+      - "8080:8080"
+    depends_on:
+      - ia-python
+      - postgres
+    environment:
+      - IA_SERVICE_URL=http://ia-python:5000
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://postgres:5432/ouvidordb
+      - SPRING_DATASOURCE_USERNAME=ouvidor
+      - SPRING_DATASOURCE_PASSWORD=ouvidor123
+    networks:
+      - ouvidorsus-net
+
+  ia-python:
+    build: ./ia-python
+    container_name: ia-python
+    ports:
+      - "5000:5000"
+    networks:
+      - ouvidorsus-net
+
+  frontend-angular:
+    build: ./frontend-angular
+    container_name: frontend-angular
+    ports:
+      - "4200:80"
+    depends_on:
+      - backend-java
+    networks:
+      - ouvidorsus-net
+
+  postgres:
+    image: postgres:15
+    container_name: postgres
+    environment:
+      POSTGRES_USER: ouvidor
+      POSTGRES_PASSWORD: ouvidor123
+      POSTGRES_DB: ouvidordb
+    ports:
+      - "5432:5432"
+    networks:
+      - ouvidorsus-net
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+networks:
+  ouvidorsus-net:
+    driver: bridge
+
+volumes:
+  postgres_data:
